@@ -1,0 +1,1088 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+
+<exchange xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" units="m" filename="" filepath="">
+  <batchtest name="Report" internal_name="Report" units="m">
+    <clashtests>
+      <clashtest name="STR vs MECH" test_type="hard" status="ok" tolerance="0.000" merge_composites="1">
+        <default_assignee display_name=""/>
+        <linkage mode="none"/>
+        <left>
+          <clashselection selfintersect="0" primtypes="67108865">
+            <locator>lcop_selection_set_tree/STR - Structural Framing</locator>
+          </clashselection>
+        </left>
+        <right>
+          <clashselection selfintersect="0" primtypes="117440513">
+            <locator>lcop_selection_set_tree/MECH - Ducts</locator>
+          </clashselection>
+        </right>
+        <rules/>
+        <summary total="23" new="23" active="0" reviewed="0" approved="0" resolved="0">
+          <testtype>Hard</testtype>
+          <teststatus>OK</teststatus>
+        </summary>
+        <clashresults>
+          <clashresult name="Clash1" guid="d76b4aae-b5c2-4c04-90e2-199b1d0d21aa" href="STR_vs_MECH_tol0_files\cd_0_0001.jpg" status="new" distance="-0.026">
+            <resultstatus>New</resultstatus>
+            <clashpoint>
+              <pos3f x="417644.239" y="78715.857" z="242.977"/>
+            </clashpoint>
+            <gridlocation></gridlocation>
+            <createddate>
+              <date year="2026" month="12" day="15" hour="20" minute="39" second="49"/>
+            </createddate>
+            <clashobjects>
+              <clashobject>
+                <objectattribute>
+                  <name>Element ID</name>
+                  <value>627740</value>
+                </objectattribute>
+                <layer>L3 TOS</layer>
+                <smarttags>
+                  <smarttag>
+                    <name>Item Name</name>
+                    <value>W18x55</value>
+                  </smarttag>
+                  <smarttag>
+                    <name>Item Type</name>
+                    <value>Structural Framing</value>
+                  </smarttag>
+                </smarttags>
+              </clashobject>
+              <clashobject>
+                <objectattribute>
+                  <name>Element ID</name>
+                  <value>1408231</value>
+                </objectattribute>
+                <layer>L2</layer>
+                <smarttags>
+                  <smarttag>
+                    <name>Item Name</name>
+                    <value>Round Duct</value>
+                  </smarttag>
+                  <smarttag>
+                    <name>Item Type</name>
+                    <value>Ducts: Round Duct: Tees</value>
+                  </smarttag>
+                </smarttags>
+              </clashobject>
+            </clashobjects>
+          </clashresult>
+          <clashresult name="Clash2" guid="d7c9c27e-129b-4837-b35c-96029326f0bc" href="STR_vs_MECH_tol0_files\cd_0_0002.jpg" status="new" distance="-0.014">
+            <resultstatus>New</resultstatus>
+            <clashpoint>
+              <pos3f x="417616.205" y="78704.775" z="239.844"/>
+            </clashpoint>
+            <gridlocation></gridlocation>
+            <createddate>
+              <date year="2026" month="12" day="15" hour="20" minute="39" second="49"/>
+            </createddate>
+            <clashobjects>
+              <clashobject>
+                <objectattribute>
+                  <name>Element ID</name>
+                  <value>769882</value>
+                </objectattribute>
+                <layer>L2 TOS</layer>
+                <smarttags>
+                  <smarttag>
+                    <name>Item Name</name>
+                    <value>16K6</value>
+                  </smarttag>
+                  <smarttag>
+                    <name>Item Type</name>
+                    <value>Structural Framing</value>
+                  </smarttag>
+                </smarttags>
+              </clashobject>
+              <clashobject>
+                <objectattribute>
+                  <name>Element ID</name>
+                  <value>1469154</value>
+                </objectattribute>
+                <layer>L1 - Block 37</layer>
+                <smarttags>
+                  <smarttag>
+                    <name>Item Name</name>
+                    <value>Round Duct</value>
+                  </smarttag>
+                  <smarttag>
+                    <name>Item Type</name>
+                    <value>Ducts: Round Duct: Tees</value>
+                  </smarttag>
+                </smarttags>
+              </clashobject>
+            </clashobjects>
+          </clashresult>
+          <clashresult name="Clash3" guid="a4e6accf-ce11-41aa-a591-7905d1236636" href="STR_vs_MECH_tol0_files\cd_0_0003.jpg" status="new" distance="-0.011">
+            <resultstatus>New</resultstatus>
+            <clashpoint>
+              <pos3f x="417610.376" y="78716.437" z="240.115"/>
+            </clashpoint>
+            <gridlocation></gridlocation>
+            <createddate>
+              <date year="2026" month="12" day="15" hour="20" minute="39" second="49"/>
+            </createddate>
+            <clashobjects>
+              <clashobject>
+                <objectattribute>
+                  <name>Element ID</name>
+                  <value>771271</value>
+                </objectattribute>
+                <layer>L2 TOS</layer>
+                <smarttags>
+                  <smarttag>
+                    <name>Item Name</name>
+                    <value>16K6</value>
+                  </smarttag>
+                  <smarttag>
+                    <name>Item Type</name>
+                    <value>Structural Framing</value>
+                  </smarttag>
+                </smarttags>
+              </clashobject>
+              <clashobject>
+                <objectattribute>
+                  <name>Element ID</name>
+                  <value>1472080</value>
+                </objectattribute>
+                <layer>L3</layer>
+                <smarttags>
+                  <smarttag>
+                    <name>Item Name</name>
+                    <value>Round Duct</value>
+                  </smarttag>
+                  <smarttag>
+                    <name>Item Type</name>
+                    <value>Ducts: Round Duct: Tees</value>
+                  </smarttag>
+                </smarttags>
+              </clashobject>
+            </clashobjects>
+          </clashresult>
+          <clashresult name="Clash4" guid="e89fd1c4-dffc-44aa-8be1-3748603a6ee3" href="STR_vs_MECH_tol0_files\cd_0_0004.jpg" status="new" distance="-0.010">
+            <resultstatus>New</resultstatus>
+            <clashpoint>
+              <pos3f x="417611.586" y="78714.212" z="255.500"/>
+            </clashpoint>
+            <gridlocation></gridlocation>
+            <createddate>
+              <date year="2026" month="12" day="15" hour="20" minute="39" second="49"/>
+            </createddate>
+            <clashobjects>
+              <clashobject>
+                <objectattribute>
+                  <name>Element ID</name>
+                  <value>799315</value>
+                </objectattribute>
+                <layer>R2 TOS</layer>
+                <smarttags>
+                  <smarttag>
+                    <name>Item Name</name>
+                    <value>16K2</value>
+                  </smarttag>
+                  <smarttag>
+                    <name>Item Type</name>
+                    <value>Structural Framing</value>
+                  </smarttag>
+                </smarttags>
+              </clashobject>
+              <clashobject>
+                <objectattribute>
+                  <name>Element ID</name>
+                  <value>1467383</value>
+                </objectattribute>
+                <layer>L5</layer>
+                <smarttags>
+                  <smarttag>
+                    <name>Item Name</name>
+                    <value>Round Duct</value>
+                  </smarttag>
+                  <smarttag>
+                    <name>Item Type</name>
+                    <value>Ducts: Round Duct: Tees</value>
+                  </smarttag>
+                </smarttags>
+              </clashobject>
+            </clashobjects>
+          </clashresult>
+          <clashresult name="Clash5" guid="afb67c6c-4be3-42fe-9fe3-4f5b8ae1743f" href="STR_vs_MECH_tol0_files\cd_0_0005.jpg" status="new" distance="-0.010">
+            <resultstatus>New</resultstatus>
+            <clashpoint>
+              <pos3f x="417632.742" y="78725.504" z="255.153"/>
+            </clashpoint>
+            <gridlocation></gridlocation>
+            <createddate>
+              <date year="2026" month="12" day="15" hour="20" minute="39" second="49"/>
+            </createddate>
+            <clashobjects>
+              <clashobject>
+                <objectattribute>
+                  <name>Element ID</name>
+                  <value>701426</value>
+                </objectattribute>
+                <layer>R2 TOS</layer>
+                <smarttags>
+                  <smarttag>
+                    <name>Item Name</name>
+                    <value>W18x55</value>
+                  </smarttag>
+                  <smarttag>
+                    <name>Item Type</name>
+                    <value>Structural Framing</value>
+                  </smarttag>
+                </smarttags>
+              </clashobject>
+              <clashobject>
+                <objectattribute>
+                  <name>Element ID</name>
+                  <value>1467553</value>
+                </objectattribute>
+                <layer>L5</layer>
+                <smarttags>
+                  <smarttag>
+                    <name>Item Name</name>
+                    <value>Round Duct</value>
+                  </smarttag>
+                  <smarttag>
+                    <name>Item Type</name>
+                    <value>Ducts: Round Duct: Tees</value>
+                  </smarttag>
+                </smarttags>
+              </clashobject>
+            </clashobjects>
+          </clashresult>
+          <clashresult name="Clash6" guid="a89dac43-690e-4a3b-b226-28307cbb1383" href="STR_vs_MECH_tol0_files\cd_0_0006.jpg" status="new" distance="-0.010">
+            <resultstatus>New</resultstatus>
+            <clashpoint>
+              <pos3f x="417632.742" y="78725.504" z="247.025"/>
+            </clashpoint>
+            <gridlocation></gridlocation>
+            <createddate>
+              <date year="2026" month="12" day="15" hour="20" minute="39" second="49"/>
+            </createddate>
+            <clashobjects>
+              <clashobject>
+                <objectattribute>
+                  <name>Element ID</name>
+                  <value>792113</value>
+                </objectattribute>
+                <layer>L4 TOS</layer>
+                <smarttags>
+                  <smarttag>
+                    <name>Item Name</name>
+                    <value>W18x55</value>
+                  </smarttag>
+                  <smarttag>
+                    <name>Item Type</name>
+                    <value>Structural Framing</value>
+                  </smarttag>
+                </smarttags>
+              </clashobject>
+              <clashobject>
+                <objectattribute>
+                  <name>Element ID</name>
+                  <value>1433561</value>
+                </objectattribute>
+                <layer>L3</layer>
+                <smarttags>
+                  <smarttag>
+                    <name>Item Name</name>
+                    <value>Round Duct</value>
+                  </smarttag>
+                  <smarttag>
+                    <name>Item Type</name>
+                    <value>Ducts: Round Duct: Tees</value>
+                  </smarttag>
+                </smarttags>
+              </clashobject>
+            </clashobjects>
+          </clashresult>
+          <clashresult name="Clash7" guid="f64ded9b-b2a5-4f84-9474-ecae1a3fabf7" href="STR_vs_MECH_tol0_files\cd_0_0007.jpg" status="new" distance="-0.010">
+            <resultstatus>New</resultstatus>
+            <clashpoint>
+              <pos3f x="417632.742" y="78725.504" z="251.089"/>
+            </clashpoint>
+            <gridlocation></gridlocation>
+            <createddate>
+              <date year="2026" month="12" day="15" hour="20" minute="39" second="49"/>
+            </createddate>
+            <clashobjects>
+              <clashobject>
+                <objectattribute>
+                  <name>Element ID</name>
+                  <value>793004</value>
+                </objectattribute>
+                <layer>L5 TOS</layer>
+                <smarttags>
+                  <smarttag>
+                    <name>Item Name</name>
+                    <value>W18x55</value>
+                  </smarttag>
+                  <smarttag>
+                    <name>Item Type</name>
+                    <value>Structural Framing</value>
+                  </smarttag>
+                </smarttags>
+              </clashobject>
+              <clashobject>
+                <objectattribute>
+                  <name>Element ID</name>
+                  <value>1466529</value>
+                </objectattribute>
+                <layer>L4</layer>
+                <smarttags>
+                  <smarttag>
+                    <name>Item Name</name>
+                    <value>Round Duct</value>
+                  </smarttag>
+                  <smarttag>
+                    <name>Item Type</name>
+                    <value>Ducts: Round Duct: Tees</value>
+                  </smarttag>
+                </smarttags>
+              </clashobject>
+            </clashobjects>
+          </clashresult>
+          <clashresult name="Clash8" guid="56449153-a671-42bd-88fe-3bb9caf7b55e" href="STR_vs_MECH_tol0_files\cd_0_0008.jpg" status="new" distance="-0.009">
+            <resultstatus>New</resultstatus>
+            <clashpoint>
+              <pos3f x="417611.441" y="78716.965" z="240.113"/>
+            </clashpoint>
+            <gridlocation></gridlocation>
+            <createddate>
+              <date year="2026" month="12" day="15" hour="20" minute="39" second="49"/>
+            </createddate>
+            <clashobjects>
+              <clashobject>
+                <objectattribute>
+                  <name>Element ID</name>
+                  <value>771273</value>
+                </objectattribute>
+                <layer>L2 TOS</layer>
+                <smarttags>
+                  <smarttag>
+                    <name>Item Name</name>
+                    <value>16K6</value>
+                  </smarttag>
+                  <smarttag>
+                    <name>Item Type</name>
+                    <value>Structural Framing</value>
+                  </smarttag>
+                </smarttags>
+              </clashobject>
+              <clashobject>
+                <objectattribute>
+                  <name>Element ID</name>
+                  <value>1472080</value>
+                </objectattribute>
+                <layer>L3</layer>
+                <smarttags>
+                  <smarttag>
+                    <name>Item Name</name>
+                    <value>Round Duct</value>
+                  </smarttag>
+                  <smarttag>
+                    <name>Item Type</name>
+                    <value>Ducts: Round Duct: Tees</value>
+                  </smarttag>
+                </smarttags>
+              </clashobject>
+            </clashobjects>
+          </clashresult>
+          <clashresult name="Clash9" guid="032dc0df-fc4b-47de-ae48-fe6e2075309c" href="STR_vs_MECH_tol0_files\cd_0_0009.jpg" status="new" distance="-0.009">
+            <resultstatus>New</resultstatus>
+            <clashpoint>
+              <pos3f x="417632.302" y="78725.289" z="251.099"/>
+            </clashpoint>
+            <gridlocation></gridlocation>
+            <createddate>
+              <date year="2026" month="12" day="15" hour="20" minute="39" second="49"/>
+            </createddate>
+            <clashobjects>
+              <clashobject>
+                <objectattribute>
+                  <name>Element ID</name>
+                  <value>793004</value>
+                </objectattribute>
+                <layer>L5 TOS</layer>
+                <smarttags>
+                  <smarttag>
+                    <name>Item Name</name>
+                    <value>W18x55</value>
+                  </smarttag>
+                  <smarttag>
+                    <name>Item Type</name>
+                    <value>Structural Framing</value>
+                  </smarttag>
+                </smarttags>
+              </clashobject>
+              <clashobject>
+                <objectattribute>
+                  <name>Element ID</name>
+                  <value>1466531</value>
+                </objectattribute>
+                <layer>L4</layer>
+                <smarttags>
+                  <smarttag>
+                    <name>Item Name</name>
+                    <value>Round Duct</value>
+                  </smarttag>
+                  <smarttag>
+                    <name>Item Type</name>
+                    <value>Ducts: Round Duct: Tees</value>
+                  </smarttag>
+                </smarttags>
+              </clashobject>
+            </clashobjects>
+          </clashresult>
+          <clashresult name="Clash10" guid="b71e0c55-3d8a-409b-8bb5-b32328715988" href="STR_vs_MECH_tol0_files\cd_0_0010.jpg" status="new" distance="-0.009">
+            <resultstatus>New</resultstatus>
+            <clashpoint>
+              <pos3f x="417632.302" y="78725.289" z="247.035"/>
+            </clashpoint>
+            <gridlocation></gridlocation>
+            <createddate>
+              <date year="2026" month="12" day="15" hour="20" minute="39" second="49"/>
+            </createddate>
+            <clashobjects>
+              <clashobject>
+                <objectattribute>
+                  <name>Element ID</name>
+                  <value>792113</value>
+                </objectattribute>
+                <layer>L4 TOS</layer>
+                <smarttags>
+                  <smarttag>
+                    <name>Item Name</name>
+                    <value>W18x55</value>
+                  </smarttag>
+                  <smarttag>
+                    <name>Item Type</name>
+                    <value>Structural Framing</value>
+                  </smarttag>
+                </smarttags>
+              </clashobject>
+              <clashobject>
+                <objectattribute>
+                  <name>Element ID</name>
+                  <value>1433599</value>
+                </objectattribute>
+                <layer>L3</layer>
+                <smarttags>
+                  <smarttag>
+                    <name>Item Name</name>
+                    <value>Round Duct</value>
+                  </smarttag>
+                  <smarttag>
+                    <name>Item Type</name>
+                    <value>Ducts: Round Duct: Tees</value>
+                  </smarttag>
+                </smarttags>
+              </clashobject>
+            </clashobjects>
+          </clashresult>
+          <clashresult name="Clash11" guid="fc959aef-88ca-4c86-b7f0-04cbe40087eb" href="STR_vs_MECH_tol0_files\cd_0_0011.jpg" status="new" distance="-0.009">
+            <resultstatus>New</resultstatus>
+            <clashpoint>
+              <pos3f x="417632.302" y="78725.289" z="255.163"/>
+            </clashpoint>
+            <gridlocation></gridlocation>
+            <createddate>
+              <date year="2026" month="12" day="15" hour="20" minute="39" second="49"/>
+            </createddate>
+            <clashobjects>
+              <clashobject>
+                <objectattribute>
+                  <name>Element ID</name>
+                  <value>701426</value>
+                </objectattribute>
+                <layer>R2 TOS</layer>
+                <smarttags>
+                  <smarttag>
+                    <name>Item Name</name>
+                    <value>W18x55</value>
+                  </smarttag>
+                  <smarttag>
+                    <name>Item Type</name>
+                    <value>Structural Framing</value>
+                  </smarttag>
+                </smarttags>
+              </clashobject>
+              <clashobject>
+                <objectattribute>
+                  <name>Element ID</name>
+                  <value>1467555</value>
+                </objectattribute>
+                <layer>L5</layer>
+                <smarttags>
+                  <smarttag>
+                    <name>Item Name</name>
+                    <value>Round Duct</value>
+                  </smarttag>
+                  <smarttag>
+                    <name>Item Type</name>
+                    <value>Ducts: Round Duct: Tees</value>
+                  </smarttag>
+                </smarttags>
+              </clashobject>
+            </clashobjects>
+          </clashresult>
+          <clashresult name="Clash12" guid="a88f92e2-446f-4a52-a477-ba6ea95a625f" href="STR_vs_MECH_tol0_files\cd_0_0012.jpg" status="new" distance="-0.004">
+            <resultstatus>New</resultstatus>
+            <clashpoint>
+              <pos3f x="417610.263" y="78721.791" z="251.447"/>
+            </clashpoint>
+            <gridlocation></gridlocation>
+            <createddate>
+              <date year="2026" month="12" day="15" hour="20" minute="39" second="49"/>
+            </createddate>
+            <clashobjects>
+              <clashobject>
+                <objectattribute>
+                  <name>Element ID</name>
+                  <value>793160</value>
+                </objectattribute>
+                <layer>L5 TOS</layer>
+                <smarttags>
+                  <smarttag>
+                    <name>Item Name</name>
+                    <value>16K6</value>
+                  </smarttag>
+                  <smarttag>
+                    <name>Item Type</name>
+                    <value>Structural Framing</value>
+                  </smarttag>
+                </smarttags>
+              </clashobject>
+              <clashobject>
+                <objectattribute>
+                  <name>Element ID</name>
+                  <value>1465950</value>
+                </objectattribute>
+                <layer>L4</layer>
+                <smarttags>
+                  <smarttag>
+                    <name>Item Name</name>
+                    <value>Round Duct</value>
+                  </smarttag>
+                  <smarttag>
+                    <name>Item Type</name>
+                    <value>Ducts: Round Duct: Tees</value>
+                  </smarttag>
+                </smarttags>
+              </clashobject>
+            </clashobjects>
+          </clashresult>
+          <clashresult name="Clash13" guid="c4fe0d07-754d-4b72-9d5a-9567b4c1446e" href="STR_vs_MECH_tol0_files\cd_0_0013.jpg" status="new" distance="-0.004">
+            <resultstatus>New</resultstatus>
+            <clashpoint>
+              <pos3f x="417610.263" y="78721.791" z="247.383"/>
+            </clashpoint>
+            <gridlocation></gridlocation>
+            <createddate>
+              <date year="2026" month="12" day="15" hour="20" minute="39" second="49"/>
+            </createddate>
+            <clashobjects>
+              <clashobject>
+                <objectattribute>
+                  <name>Element ID</name>
+                  <value>792270</value>
+                </objectattribute>
+                <layer>L4 TOS</layer>
+                <smarttags>
+                  <smarttag>
+                    <name>Item Name</name>
+                    <value>16K6</value>
+                  </smarttag>
+                  <smarttag>
+                    <name>Item Type</name>
+                    <value>Structural Framing</value>
+                  </smarttag>
+                </smarttags>
+              </clashobject>
+              <clashobject>
+                <objectattribute>
+                  <name>Element ID</name>
+                  <value>1426461</value>
+                </objectattribute>
+                <layer>L3</layer>
+                <smarttags>
+                  <smarttag>
+                    <name>Item Name</name>
+                    <value>Round Duct</value>
+                  </smarttag>
+                  <smarttag>
+                    <name>Item Type</name>
+                    <value>Ducts: Round Duct: Tees</value>
+                  </smarttag>
+                </smarttags>
+              </clashobject>
+            </clashobjects>
+          </clashresult>
+          <clashresult name="Clash14" guid="b80f0886-e4d4-4f11-97c3-ccf23380fb96" href="STR_vs_MECH_tol0_files\cd_0_0014.jpg" status="new" distance="-0.004">
+            <resultstatus>New</resultstatus>
+            <clashpoint>
+              <pos3f x="417609.066" y="78721.214" z="255.516"/>
+            </clashpoint>
+            <gridlocation></gridlocation>
+            <createddate>
+              <date year="2026" month="12" day="15" hour="20" minute="39" second="49"/>
+            </createddate>
+            <clashobjects>
+              <clashobject>
+                <objectattribute>
+                  <name>Element ID</name>
+                  <value>720223</value>
+                </objectattribute>
+                <layer>R2 TOS</layer>
+                <smarttags>
+                  <smarttag>
+                    <name>Item Name</name>
+                    <value>16K2</value>
+                  </smarttag>
+                  <smarttag>
+                    <name>Item Type</name>
+                    <value>Structural Framing</value>
+                  </smarttag>
+                </smarttags>
+              </clashobject>
+              <clashobject>
+                <objectattribute>
+                  <name>Element ID</name>
+                  <value>1467327</value>
+                </objectattribute>
+                <layer>L5</layer>
+                <smarttags>
+                  <smarttag>
+                    <name>Item Name</name>
+                    <value>Round Duct</value>
+                  </smarttag>
+                  <smarttag>
+                    <name>Item Type</name>
+                    <value>Ducts: Round Duct: Tees</value>
+                  </smarttag>
+                </smarttags>
+              </clashobject>
+            </clashobjects>
+          </clashresult>
+          <clashresult name="Clash15" guid="73ef3fd4-cddd-4678-9410-e7a42a389b53" href="STR_vs_MECH_tol0_files\cd_0_0015.jpg" status="new" distance="-0.004">
+            <resultstatus>New</resultstatus>
+            <clashpoint>
+              <pos3f x="417611.594" y="78712.050" z="247.322"/>
+            </clashpoint>
+            <gridlocation></gridlocation>
+            <createddate>
+              <date year="2026" month="12" day="15" hour="20" minute="39" second="49"/>
+            </createddate>
+            <clashobjects>
+              <clashobject>
+                <objectattribute>
+                  <name>Element ID</name>
+                  <value>792341</value>
+                </objectattribute>
+                <layer>L4 TOS</layer>
+                <smarttags>
+                  <smarttag>
+                    <name>Item Name</name>
+                    <value>16K6</value>
+                  </smarttag>
+                  <smarttag>
+                    <name>Item Type</name>
+                    <value>Structural Framing</value>
+                  </smarttag>
+                </smarttags>
+              </clashobject>
+              <clashobject>
+                <objectattribute>
+                  <name>Element ID</name>
+                  <value>1422930</value>
+                </objectattribute>
+                <layer>L3</layer>
+                <smarttags>
+                  <smarttag>
+                    <name>Item Name</name>
+                    <value>Round Duct</value>
+                  </smarttag>
+                  <smarttag>
+                    <name>Item Type</name>
+                    <value>Ducts: Round Duct: Tees</value>
+                  </smarttag>
+                </smarttags>
+              </clashobject>
+            </clashobjects>
+          </clashresult>
+          <clashresult name="Clash16" guid="935635a0-b58a-42e0-9f27-58354c2efb4c" href="STR_vs_MECH_tol0_files\cd_0_0016.jpg" status="new" distance="-0.004">
+            <resultstatus>New</resultstatus>
+            <clashpoint>
+              <pos3f x="417610.168" y="78721.737" z="255.507"/>
+            </clashpoint>
+            <gridlocation></gridlocation>
+            <createddate>
+              <date year="2026" month="12" day="15" hour="20" minute="39" second="49"/>
+            </createddate>
+            <clashobjects>
+              <clashobject>
+                <objectattribute>
+                  <name>Element ID</name>
+                  <value>720222</value>
+                </objectattribute>
+                <layer>R2 TOS</layer>
+                <smarttags>
+                  <smarttag>
+                    <name>Item Name</name>
+                    <value>16K2</value>
+                  </smarttag>
+                  <smarttag>
+                    <name>Item Type</name>
+                    <value>Structural Framing</value>
+                  </smarttag>
+                </smarttags>
+              </clashobject>
+              <clashobject>
+                <objectattribute>
+                  <name>Element ID</name>
+                  <value>1467327</value>
+                </objectattribute>
+                <layer>L5</layer>
+                <smarttags>
+                  <smarttag>
+                    <name>Item Name</name>
+                    <value>Round Duct</value>
+                  </smarttag>
+                  <smarttag>
+                    <name>Item Type</name>
+                    <value>Ducts: Round Duct: Tees</value>
+                  </smarttag>
+                </smarttags>
+              </clashobject>
+            </clashobjects>
+          </clashresult>
+          <clashresult name="Clash17" guid="e0910643-ad6a-4562-a835-89f3c19c24e6" href="STR_vs_MECH_tol0_files\cd_0_0017.jpg" status="new" distance="-0.003">
+            <resultstatus>New</resultstatus>
+            <clashpoint>
+              <pos3f x="417608.111" y="78720.743" z="247.385"/>
+            </clashpoint>
+            <gridlocation></gridlocation>
+            <createddate>
+              <date year="2026" month="12" day="15" hour="20" minute="39" second="49"/>
+            </createddate>
+            <clashobjects>
+              <clashobject>
+                <objectattribute>
+                  <name>Element ID</name>
+                  <value>792268</value>
+                </objectattribute>
+                <layer>L4 TOS</layer>
+                <smarttags>
+                  <smarttag>
+                    <name>Item Name</name>
+                    <value>16K6</value>
+                  </smarttag>
+                  <smarttag>
+                    <name>Item Type</name>
+                    <value>Structural Framing</value>
+                  </smarttag>
+                </smarttags>
+              </clashobject>
+              <clashobject>
+                <objectattribute>
+                  <name>Element ID</name>
+                  <value>1426461</value>
+                </objectattribute>
+                <layer>L3</layer>
+                <smarttags>
+                  <smarttag>
+                    <name>Item Name</name>
+                    <value>Round Duct</value>
+                  </smarttag>
+                  <smarttag>
+                    <name>Item Type</name>
+                    <value>Ducts: Round Duct: Tees</value>
+                  </smarttag>
+                </smarttags>
+              </clashobject>
+            </clashobjects>
+          </clashresult>
+          <clashresult name="Clash18" guid="f5978f68-b4a9-419f-9c14-f2f7314408b3" href="STR_vs_MECH_tol0_files\cd_0_0018.jpg" status="new" distance="-0.003">
+            <resultstatus>New</resultstatus>
+            <clashpoint>
+              <pos3f x="417608.111" y="78720.743" z="251.449"/>
+            </clashpoint>
+            <gridlocation></gridlocation>
+            <createddate>
+              <date year="2026" month="12" day="15" hour="20" minute="39" second="49"/>
+            </createddate>
+            <clashobjects>
+              <clashobject>
+                <objectattribute>
+                  <name>Element ID</name>
+                  <value>793158</value>
+                </objectattribute>
+                <layer>L5 TOS</layer>
+                <smarttags>
+                  <smarttag>
+                    <name>Item Name</name>
+                    <value>16K6</value>
+                  </smarttag>
+                  <smarttag>
+                    <name>Item Type</name>
+                    <value>Structural Framing</value>
+                  </smarttag>
+                </smarttags>
+              </clashobject>
+              <clashobject>
+                <objectattribute>
+                  <name>Element ID</name>
+                  <value>1465950</value>
+                </objectattribute>
+                <layer>L4</layer>
+                <smarttags>
+                  <smarttag>
+                    <name>Item Name</name>
+                    <value>Round Duct</value>
+                  </smarttag>
+                  <smarttag>
+                    <name>Item Type</name>
+                    <value>Ducts: Round Duct: Tees</value>
+                  </smarttag>
+                </smarttags>
+              </clashobject>
+            </clashobjects>
+          </clashresult>
+          <clashresult name="Clash19" guid="7e3452aa-4aca-413e-a8a6-fbe051b69cd4" href="STR_vs_MECH_tol0_files\cd_0_0019.jpg" status="new" distance="-0.003">
+            <resultstatus>New</resultstatus>
+            <clashpoint>
+              <pos3f x="417611.457" y="78711.983" z="251.385"/>
+            </clashpoint>
+            <gridlocation></gridlocation>
+            <createddate>
+              <date year="2026" month="12" day="15" hour="20" minute="39" second="49"/>
+            </createddate>
+            <clashobjects>
+              <clashobject>
+                <objectattribute>
+                  <name>Element ID</name>
+                  <value>793228</value>
+                </objectattribute>
+                <layer>L5 TOS</layer>
+                <smarttags>
+                  <smarttag>
+                    <name>Item Name</name>
+                    <value>16K6</value>
+                  </smarttag>
+                  <smarttag>
+                    <name>Item Type</name>
+                    <value>Structural Framing</value>
+                  </smarttag>
+                </smarttags>
+              </clashobject>
+              <clashobject>
+                <objectattribute>
+                  <name>Element ID</name>
+                  <value>1465878</value>
+                </objectattribute>
+                <layer>L4</layer>
+                <smarttags>
+                  <smarttag>
+                    <name>Item Name</name>
+                    <value>Round Duct</value>
+                  </smarttag>
+                  <smarttag>
+                    <name>Item Type</name>
+                    <value>Ducts: Round Duct: Tees</value>
+                  </smarttag>
+                </smarttags>
+              </clashobject>
+            </clashobjects>
+          </clashresult>
+          <clashresult name="Clash20" guid="6402efcc-78d7-4624-a64f-fa670bac77ac" href="STR_vs_MECH_tol0_files\cd_0_0020.jpg" status="new" distance="-0.003">
+            <resultstatus>New</resultstatus>
+            <clashpoint>
+              <pos3f x="417611.457" y="78711.983" z="255.449"/>
+            </clashpoint>
+            <gridlocation></gridlocation>
+            <createddate>
+              <date year="2026" month="12" day="15" hour="20" minute="39" second="49"/>
+            </createddate>
+            <clashobjects>
+              <clashobject>
+                <objectattribute>
+                  <name>Element ID</name>
+                  <value>799316</value>
+                </objectattribute>
+                <layer>R2 TOS</layer>
+                <smarttags>
+                  <smarttag>
+                    <name>Item Name</name>
+                    <value>16K2</value>
+                  </smarttag>
+                  <smarttag>
+                    <name>Item Type</name>
+                    <value>Structural Framing</value>
+                  </smarttag>
+                </smarttags>
+              </clashobject>
+              <clashobject>
+                <objectattribute>
+                  <name>Element ID</name>
+                  <value>1467255</value>
+                </objectattribute>
+                <layer>L5</layer>
+                <smarttags>
+                  <smarttag>
+                    <name>Item Name</name>
+                    <value>Round Duct</value>
+                  </smarttag>
+                  <smarttag>
+                    <name>Item Type</name>
+                    <value>Ducts: Round Duct: Tees</value>
+                  </smarttag>
+                </smarttags>
+              </clashobject>
+            </clashobjects>
+          </clashresult>
+          <clashresult name="Clash21" guid="8bfbe25d-fa32-471b-9ba9-5800bee99909" href="STR_vs_MECH_tol0_files\cd_0_0021.jpg" status="new" distance="-0.003">
+            <resultstatus>New</resultstatus>
+            <clashpoint>
+              <pos3f x="417609.183" y="78721.274" z="251.455"/>
+            </clashpoint>
+            <gridlocation></gridlocation>
+            <createddate>
+              <date year="2026" month="12" day="15" hour="20" minute="39" second="49"/>
+            </createddate>
+            <clashobjects>
+              <clashobject>
+                <objectattribute>
+                  <name>Element ID</name>
+                  <value>793159</value>
+                </objectattribute>
+                <layer>L5 TOS</layer>
+                <smarttags>
+                  <smarttag>
+                    <name>Item Name</name>
+                    <value>16K6</value>
+                  </smarttag>
+                  <smarttag>
+                    <name>Item Type</name>
+                    <value>Structural Framing</value>
+                  </smarttag>
+                </smarttags>
+              </clashobject>
+              <clashobject>
+                <objectattribute>
+                  <name>Element ID</name>
+                  <value>1465950</value>
+                </objectattribute>
+                <layer>L4</layer>
+                <smarttags>
+                  <smarttag>
+                    <name>Item Name</name>
+                    <value>Round Duct</value>
+                  </smarttag>
+                  <smarttag>
+                    <name>Item Type</name>
+                    <value>Ducts: Round Duct: Tees</value>
+                  </smarttag>
+                </smarttags>
+              </clashobject>
+            </clashobjects>
+          </clashresult>
+          <clashresult name="Clash22" guid="10c6728f-445b-41ee-abc9-727070ed970b" href="STR_vs_MECH_tol0_files\cd_0_0022.jpg" status="new" distance="-0.003">
+            <resultstatus>New</resultstatus>
+            <clashpoint>
+              <pos3f x="417609.183" y="78721.274" z="247.391"/>
+            </clashpoint>
+            <gridlocation></gridlocation>
+            <createddate>
+              <date year="2026" month="12" day="15" hour="20" minute="39" second="49"/>
+            </createddate>
+            <clashobjects>
+              <clashobject>
+                <objectattribute>
+                  <name>Element ID</name>
+                  <value>792269</value>
+                </objectattribute>
+                <layer>L4 TOS</layer>
+                <smarttags>
+                  <smarttag>
+                    <name>Item Name</name>
+                    <value>16K6</value>
+                  </smarttag>
+                  <smarttag>
+                    <name>Item Type</name>
+                    <value>Structural Framing</value>
+                  </smarttag>
+                </smarttags>
+              </clashobject>
+              <clashobject>
+                <objectattribute>
+                  <name>Element ID</name>
+                  <value>1426461</value>
+                </objectattribute>
+                <layer>L3</layer>
+                <smarttags>
+                  <smarttag>
+                    <name>Item Name</name>
+                    <value>Round Duct</value>
+                  </smarttag>
+                  <smarttag>
+                    <name>Item Type</name>
+                    <value>Ducts: Round Duct: Tees</value>
+                  </smarttag>
+                </smarttags>
+              </clashobject>
+            </clashobjects>
+          </clashresult>
+          <clashresult name="Clash23" guid="54247984-6732-4c84-839a-d78775513a33" href="STR_vs_MECH_tol0_files\cd_0_0023.jpg" status="new" distance="-0.003">
+            <resultstatus>New</resultstatus>
+            <clashpoint>
+              <pos3f x="417607.991" y="78720.660" z="255.505"/>
+            </clashpoint>
+            <gridlocation></gridlocation>
+            <createddate>
+              <date year="2026" month="12" day="15" hour="20" minute="39" second="49"/>
+            </createddate>
+            <clashobjects>
+              <clashobject>
+                <objectattribute>
+                  <name>Element ID</name>
+                  <value>720224</value>
+                </objectattribute>
+                <layer>R2 TOS</layer>
+                <smarttags>
+                  <smarttag>
+                    <name>Item Name</name>
+                    <value>16K2</value>
+                  </smarttag>
+                  <smarttag>
+                    <name>Item Type</name>
+                    <value>Structural Framing</value>
+                  </smarttag>
+                </smarttags>
+              </clashobject>
+              <clashobject>
+                <objectattribute>
+                  <name>Element ID</name>
+                  <value>1467327</value>
+                </objectattribute>
+                <layer>L5</layer>
+                <smarttags>
+                  <smarttag>
+                    <name>Item Name</name>
+                    <value>Round Duct</value>
+                  </smarttag>
+                  <smarttag>
+                    <name>Item Type</name>
+                    <value>Ducts: Round Duct: Tees</value>
+                  </smarttag>
+                </smarttags>
+              </clashobject>
+            </clashobjects>
+          </clashresult>
+        </clashresults>
+      </clashtest>
+    </clashtests>
+    <selectionsets/>
+  </batchtest>
+</exchange>

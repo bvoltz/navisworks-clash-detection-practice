@@ -1,0 +1,7 @@
+# Autodesk model files: never commit (Autodesk sample models, large, educational license)
+*.rvt
+*.rfa
+*.nwc
+*.nwf
+*.nwd
+*.bak
