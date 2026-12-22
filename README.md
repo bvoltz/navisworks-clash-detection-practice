@@ -2,7 +2,7 @@
 
 **Britt Voltz** · VDC / BIM Automation · [github.com/bvoltz](https://github.com/bvoltz)
 
-A full coordination cycle in **Navisworks Manage 2027** on Autodesk's **Snowdon Towers** sample building: federate the models, build sets per trade, run hard clash tests at two tolerances, review results, separate real conflicts from modeling noise, group clashes into issues, assign owners, and publish reports.
+A full coordination cycle in **Navisworks Manage 2027** on Autodesk's **Snowdon Towers** sample building: federate the models, build sets per trade, run hard clash tests at two tolerances, review results, separate real conflicts from modeling noise, group clashes into issues, assign owners, publish reports, then **fix a clash in Revit and re-run the test to confirm it Resolved**.
 
 > **Practice project.** I used Autodesk's public Snowdon Towers sample models with a Navisworks educational license (non-commercial, learning use). This repo holds only my screenshots, reports and write-up; no model files.
 
@@ -17,9 +17,10 @@ A full coordination cycle in **Navisworks Manage 2027** on Autodesk's **Snowdon 
 | **Results at 0" tolerance** | **23 clashes** |
 | **Results at 1" tolerance** | **1 clash** |
 | **After review and grouping** | **6 issues**: 4 Active, 2 Reviewed, all assigned to Mechanical |
-| **Deliverables** | Grouped HTML clash report, XML export, 8 screenshots |
+| **Closing the loop** | Lowered one duct 1½" in Revit → refreshed → re-ran: **2 clashes Resolved, 0 new**. The largest clash (A-9) turned out to be a sideways overlap blocked by duct connections, so I flagged it for a reroute |
+| **Deliverables** | Grouped HTML clash report, XML export, 12 screenshots |
 
-**The takeaway:** 23 raw clashes were really **6 coordination issues**. Most repeated at the same grid lines on the typical floors (L3–L5), so a few duct-routing fixes would clear most of the list.
+**The takeaway:** 23 raw clashes were really **6 coordination issues**. Most repeated at the same grid lines on the typical floors (L3–L5), so a few duct-routing fixes would clear most of the list. And before choosing a fix, **check which way the clash overlaps** (see [section 7](#7-closing-the-loop-fix-in-revit-re-run-resolved)).
 
 ***
 
@@ -65,13 +66,14 @@ Raising the tolerance to 1" dropped the list from **23 to 1**: 22 overlaps were 
 
 ## 4. Reviewing clashes: real vs. noise
 
-### Real clash: duct into the bottom of a beam (L2, grid A-9)
+### Real clash: duct into a beam (L2, grid A-9)
 ![Real clash at L2 A-9](images/03_real-clash_L2-A9.png)
 
 - **Items:** W18x55 steel beam vs. round duct
 - **Overlap:** 0.026 m (**≈ 1.0"**), the largest in the model
-- **Read:** a vertical round duct is modeled about an inch too tall and runs into the beam's bottom flange.
-- **Proposed fix:** Mechanical shortens or lowers the duct to clear the steel. No penetration in the beam.
+- **First read:** I assumed the duct was running up into the beam's bottom flange and proposed lowering it.
+- **What Block 7 showed:** that read was wrong. The overlap is **sideways**, into the edge of the beam (details in [section 7](#7-closing-the-loop-fix-in-revit-re-run-resolved)).
+- **Current action:** Mechanical to reroute the run. No penetration in the beam.
 
 ### False alarm: duct touching a joist chord (L3, grid E-5)
 ![False alarm at L3 E-5](images/04_false-alarm_L3-E5.png)
@@ -97,10 +99,10 @@ I grouped clashes by **location and root cause** and gave every issue the same n
 
 | # | Issue | Clashes | Steel | Worst overlap | Status | Owner | Proposed action |
 |---|---|---|---|---|---|---|---|
-| 1 | **L2 – Duct into beam – Grid A-9** | 1 | W18x55 beam | ≈ 1.0" | Active | MECH | Shorten or lower the vertical duct to clear the beam |
+| 1 | **L2 – Duct into beam – Grid A-9** | 1 | W18x55 beam | ≈ 1.0" | Active | MECH | Reroute the run (lowering doesn't help: the overlap is sideways) |
 | 2 | **M1 – Duct vs framing – Grid B/D-5** | 3 | 16K6 joists | ≈ 0.55" | Active | MECH | Reroute or lower the ducts below the joists on the mezzanine |
 | 3 | **L5 – Duct inside joist – Grid D-5** | 1 | 16K2 joist | ≈ 0.4" | Active | MECH | Confirm the duct fits through the web openings; adjust if not |
-| 4 | **L3–L5 – Duct vs beams – Grid D-8(1)** | 6 | W18x55 beams | ≈ 0.4" | Active | MECH | One duct run repeated on 3 floors: one routing fix clears all 6 |
+| 4 | **L3–L5 – Duct vs beams – Grid D-8(1)** | 6 | W18x55 beams | ≈ 0.4" | Active (2 of 6 Resolved) | MECH | Same duct layout on 3 floors: lowering the L5 duct 1½" resolved 2; the other 4 are on other duct elements |
 | 5 | **L3–L5 – Duct vs joists – Grid E-5** | 9 | 16K6 joists | ≈ 0.16" | Reviewed | MECH | Modeling precision; confirm clearance |
 | 6 | **L3–L5 – Duct vs joists – Grid C(2)** | 3 | 16K6 joists | ≈ 0.16" | Reviewed | MECH | Modeling precision; confirm clearance |
 
@@ -115,7 +117,7 @@ I grouped clashes by **location and root cause** and gave every issue the same n
 ### Issue 4: L3–L5 – Duct vs beams – Grid D-8(1)
 ![Group L3-L5 D-8](images/08_group_L3-L5-D8.png)
 
-The same duct crosses the same beam on **L3, L4 and L5**, stacked directly above each other. That's why 6 clashes are **one** issue.
+The same duct layout crosses the same beams on **L3, L4 and L5**, stacked directly above each other. That's why 6 clashes are **one** issue: one design change, applied on each floor. But each floor's duct is a separate Revit element, so lowering the L5 duct cleared only the 2 clashes on that element; the other 4 are on other duct elements in the group (see section 7).
 
 ***
 
@@ -128,7 +130,45 @@ The same duct crosses the same beam on **L3, L4 and L5**, stacked directly above
 
 ***
 
-## 7. Problems I solved along the way
+## 7. Closing the loop: fix in Revit, re-run, Resolved
+
+The goal: change the model where the clash comes from, bring the update into Navisworks, re-run the test, and see the clash marked **Resolved**. It took two attempts, and the failed one taught the bigger lesson.
+
+### Attempt 1: L2 A-9, the largest clash (not resolved)
+
+| Step | What happened |
+|---|---|
+| Find the element | Read the duct's Revit **Element ID** in Navisworks Properties, then used **Select by ID** in Revit |
+| Fix 1: lower it 2" | Changed the duct's Middle Elevation by 2" (enough for the 1.0" overlap plus clearance), saved, rebuilt the cache, re-ran |
+| Result | Still **Active**, overlap still exactly **0.026 m**. Navisworks showed the new elevation, so the change came through, but the overlap didn't move |
+| Diagnosis | If moving the duct down doesn't change the overlap, the overlap isn't vertical. Looking at the clash from the side confirmed it: the duct overlaps the **edge of the beam sideways** |
+| Fix 2: move it sideways 2" | Revit refused in both directions: the duct is **locked in by connected fittings at both ends**, so moving it alone would flip a connection |
+| Outcome | Reverted the change, left the clash **Active**, and commented: lowering didn't help, sideways move blocked by connections, **MECH to reroute the run** |
+
+![A-9 still Active after lowering the duct 2"](images/09_a9-still-active-after-lowering.png)
+
+![A-9 seen from the side: the duct overlaps the beam edge sideways](images/10_a9-sideways-overlap.png)
+
+**Lesson:** the clash report tells you *how much* things overlap, not *which way*. **Check the direction before choosing the fix.** And a duct between fittings can't be moved on its own. On a real project, the trade's detailer moves or reroutes the whole run.
+
+### Attempt 2: D-8(1), duct under a beam (resolved)
+
+This time I checked the direction first. I skipped L5 D-5 (the duct threads through the joist web, so it's sideways again) and picked a duct crossing **under** a solid W18x55 beam: a **vertical** overlap of 0.010 m (≈ 0.4").
+
+![Clash5 before: duct crossing under the W18x55 beam](images/11_d8-clash5-before.png)
+
+| Step | What happened |
+|---|---|
+| Fix | Lowered the duct's Middle Elevation by **1½"** (10' 10" → 10' 8½"): clears the 0.4" overlap with about 1" to spare |
+| Update | Saved the Revit model, rebuilt the HVAC cache, reopened the NWF |
+| Re-run | **Clash5 and Clash11 → Resolved.** The same duct crosses two beams, so one change cleared both |
+| Side effects | **0 new clashes**: the lower duct didn't create a conflict anywhere else |
+
+![Clash5 and Clash11 Resolved after the re-run](images/12_d8-clash5-11-resolved.png)
+
+***
+
+## 8. Problems I solved along the way
 
 | Problem | What I did |
 |---|---|
@@ -138,22 +178,29 @@ The same duct crosses the same beam on **L3, L4 and L5**, stacked directly above
 | *Find Items* crashed Navisworks every time | Built the sets from the Selection Tree's **Properties** view instead |
 | Navisworks units in meters | Converted tolerances (1" = 0.0254 m) and documented it |
 | A test's tolerance was changed after it ran, so results showed **Old** | Reset the tolerance, re-ran and saved: one test per tolerance |
+| Revit wouldn't save: *"read-only or opened by someone else"* | The model copies kept the read-only flag from the Autodesk samples folder; cleared it on the file I was editing |
+| **Refresh** didn't pick up the Revit change | The NWF loads the `.nwc` cache, and Refresh only reloads files that changed. This laptop's Revit has no NWC exporter, so I opened the updated `.rvt` in Navisworks to rebuild the cache, then reopened the NWF |
+| Tab-selecting the duct grabbed the **linked Electrical model** instead, and moved it | Caught it in Properties ("Linked Revit Model"), closed Revit without saving and reopened clean |
+| Clicks in Navisworks weren't selecting objects | The **Pan** tool was active; switched back to **Select** |
 
 ***
 
-## 8. Key concepts applied
+## 9. Key concepts applied
 
 - **Hard vs. clearance clashes:** physical overlap vs. too close (access, insulation, code clearance)
 - **Tolerance:** filters small overlaps; set by the BEP, applied with judgment
-- **Statuses:** New → Active (found again, not fixed) → Reviewed → Approved → Resolved. After re-running, my clashes moved from *New* to *Active*, which is how progress is tracked between model updates.
+- **Statuses:** New → Active (found again, not fixed) → Reviewed → Approved → Resolved. After re-running, my clashes moved from *New* to *Active*; after the Revit fix, two moved to **Resolved**. That's how progress is tracked between model updates.
+- **Clash direction:** overlap depth alone doesn't say which way to move. A vertical overlap is fixed by elevation, a sideways one by a horizontal move or reroute
+- **Connected elements:** ducts and pipes are tied to their fittings, so fixes usually move a whole run, not one piece
 - **Grouping:** one root cause = one issue, so the meeting talks about decisions, not 23 rows
 - **Ownership:** every issue gets an assignee, a comment and a next step
 
 ***
 
-## 9. Next steps
+## 10. Next steps
 
-- [ ] **Close the loop:** move the L2 A-9 duct in Revit → refresh in Navisworks → re-run → confirm **Resolved**
+- [x] **Close the loop:** fix a clash in Revit → refresh in Navisworks → re-run → confirm **Resolved** (D-8, Clash5 and Clash11)
+- [ ] Apply the same fix to the other 4 clashes in D-8(1), and reroute A-9 as a whole run
 - [ ] Run the remaining tests: MECH vs PLMB, STR vs PLMB, and an electrical **clearance** test (cable trays vs. ducts and pipes)
 - [ ] **Python clash tracker:** read the XML export and summarize open vs. resolved issues by trade and level over time
 
