@@ -193,13 +193,6 @@ This time I selected the clash with the **Select** tool active, so Properties sh
 
 ***
 
-## 10. Next steps
 
-- [x] **Close the loop:** fix a clash in Revit → refresh in Navisworks → re-run → confirm **Resolved** (D-8, Clash5 and Clash11)
-- [ ] Fix A-9 on the correct duct (1408231), and apply the same fix to the other 4 clashes in D-8(1)
-- [ ] Run the remaining tests: MECH vs PLMB, STR vs PLMB, and an electrical **clearance** test (cable trays vs. ducts and pipes)
-- [ ] **Python clash tracker:** read the XML export and summarize open vs. resolved issues by trade and level over time
-
-***
 
 *Snowdon Towers sample models © Autodesk, used for learning with an educational license. Screenshots and write-up are my own.*
